@@ -1,4 +1,4 @@
-This is a test from [Regular Expression Matching Can Be Simple And Fast ](http://swtch.com/~rsc/regexp/regexp1.html). A lot of regexp implementations in different languages fail this test.
+This is a test from [Regular Expression Matching Can Be Simple And Fast](http://swtch.com/~rsc/regexp/regexp1.html). A lot of regexp implementations in different languages fail this test.
 
 Here's the evidence that regexp-applicative passes the test. Tested with v0.1.3
 
