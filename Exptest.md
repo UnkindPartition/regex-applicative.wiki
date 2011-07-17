@@ -2,6 +2,8 @@ This is a test from [Regular Expression Matching Can Be Simple And Fast ](http:/
 
 Here's the evidence that regexp-applicative passes the test. Tested with v0.1.3
 
+The test is to match the string consisting of _n_ `a`'s against the regexp `(a?){n}a{n}`.
+
     import Text.Regex.Applicative
     import Data.Traversable
 
