@@ -53,8 +53,8 @@ There are some tricks to improve the constant factor (pack 0s and 1s as bits in 
 Int). Also there are tricks to help the memory consumption (collect and optimize
 the priority lists once in a while).
 
-I feel that there should be a nice constant-space efficient algorithm to keep
-track of priorities, but failed to find it.
+*I feel that there should be a nice constant-space efficient algorithm to keep
+track of priorities, but failed to find it.*
 
 ## So...
 
