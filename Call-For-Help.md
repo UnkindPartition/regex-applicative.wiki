@@ -69,3 +69,9 @@ I'm looking forward to your ideas and patches.
 
 [play]: http://sebfisch.github.com/haskell-regexp/regexp-play.pdf
 [semantics]: http://www.haskell.org/haskellwiki/Regular_expressions#.28apple.7Corange.29
+
+## Responses
+Discussion emerged in two places: [on the Haskell reddit][reddit], and [on the haskell-cafe mailing list][cafe].
+
+[reddit]: http://www.reddit.com/r/haskell/comments/kdy3t/regexapplicative_library_needs_your_help/
+[cafe]: http://groups.google.com/group/haskell-cafe/browse_frm/thread/bf984552e0f19d3
