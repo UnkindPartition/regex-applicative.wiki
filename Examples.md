@@ -1,7 +1,6 @@
 ## Simple URL parsing
 Originally published on [StackOverflow](http://stackoverflow.com/questions/7882512/pcre-in-haskell-what-where-how/7902344#7902344).
 
-```Ruby
     import Text.Regex.Applicative
 
     data Protocol = HTTP | FTP deriving Show
@@ -20,4 +19,3 @@ Originally published on [StackOverflow](http://stackoverflow.com/questions/78825
     url = URL <$> protocol <* string "://" <*> host <* sym '/' <*> many anySym
 
     main = print $ "http://stackoverflow.com/questions" =~ url
-```
