@@ -1,5 +1,6 @@
-*Summary: I think this library can be very cool, but it needs your
-help.*
+## Update
+
+Now this issue is resolved by adopting approach similar to that of re2 library. TODO: describe the details.
 
 ## Motivation
 
