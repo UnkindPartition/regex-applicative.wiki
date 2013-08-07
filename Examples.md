@@ -1,6 +1,7 @@
 ## Simple URL parsing
 Originally published on [StackOverflow](http://stackoverflow.com/questions/7882512/pcre-in-haskell-what-where-how/7902344#7902344).
 
+```haskell
     import Text.Regex.Applicative
 
     data Protocol = HTTP | FTP deriving Show
@@ -19,8 +20,11 @@ Originally published on [StackOverflow](http://stackoverflow.com/questions/78825
     url = URL <$> protocol <* string "://" <*> host <* sym '/' <*> many anySym
 
     main = print $ "http://stackoverflow.com/questions" =~ url
+```
 
 ## Simple expression language
+
+```haskell
     import Text.Regex.Applicative
     import Data.Char hiding (Space)
     import Data.Maybe
@@ -56,3 +60,4 @@ Originally published on [StackOverflow](http://stackoverflow.com/questions/78825
     lexemes = catMaybes <$> many ((Just <$> lexeme) <|> (Nothing <$ space))
 
     main = print $ "a + 2*b - 3/c" =~ lexemes
+```
