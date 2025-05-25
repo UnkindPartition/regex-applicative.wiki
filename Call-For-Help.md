@@ -62,13 +62,13 @@ track of priorities, but failed to find it.*
 I know there are a lot of bright minds in the Haskell community. It would be
 great if we manage to make this work.
 
-You can find the code at https://github.com/feuerbach/regex-applicative
+You can find the code at https://github.com/UnkindPartition/regex-applicative
 
 It's best to keep the discussion on the haskell-cafe mailing list.
 
 I'm looking forward to your ideas and patches.
 
-[play]: http://sebfisch.github.com/haskell-regexp/regexp-play.pdf
+[play]: https://sebfisch.github.io/haskell-regexp/regexp-play.pdf
 [semantics]: http://www.haskell.org/haskellwiki/Regular_expressions#.28apple.7Corange.29
 
 ## Responses
